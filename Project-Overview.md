@@ -1,3 +1,5 @@
 Welcome to the librato-chart-sender wiki!
 
-* [ ] sth
+* [ ] foo
+* [x] bar
+* [ ] baz
