@@ -1,7 +1,8 @@
-Welcome to the librato-chart-sender wiki!
+### Description
 
-- [ ] a task list item
-- [ ] list syntax required
-- [ ] normal **formatting**, @mentions, #1234 refs
-- [ ] incomplete
-- [x] completed
+Target of this project is to take the librato charts and send them every week to the rupeals email
+
+### Steps
+
+- [] create simple program that gets the invoice from IX 
+
