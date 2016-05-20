@@ -7,4 +7,4 @@ Target of this project is to take the librato charts and send them every week to
 ### Steps
 
 - [x] create simple program that gets the invoice from IX 
-- [ ] create program that downloads sample chart from librato
+- [x] create program that downloads sample chart from librato
